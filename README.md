@@ -2,8 +2,6 @@
 
 > **SCL Internship · Cadence Genus + Innovus · 180 nm ASIC implementation**
 
-A public, interview-oriented engineering record of the ASIC implementation work performed on a **32-bit, five-stage RV32I RISC-V processor**, covering synthesis, floorplanning, placement, CTS, routing, post-route optimization, chip-level I/O integration, memory-integration work, and physical-design analysis.
-
 The repository deliberately separates **evidence-backed results** from **reconstructed reference scripts**. It does not claim that an internal SCL TCL script has been reproduced verbatim when the original script was not supplied.
 
 ## Project at a glance
